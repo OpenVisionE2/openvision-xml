@@ -3,7 +3,7 @@
 <!--
 	This data has been extracted from the official IANA data
 	as distributed by TimezonesDB (https://timezonedb.com) on
-	November 2026 by the program TimeZoneUpdater written by IanSav.
+	December 2026 by the program TimeZoneUpdater written by IanSav.
 
 	IMPORTANT NOTE: It is preferred that this file not be edited
 	except to bring it into line with future IANA updates.  If this
@@ -28,7 +28,6 @@
 	<zone name="(GMT-09:00) United States: Nome" zone="America/Nome" countryCode="US" languageCode="en" localeCode="en_US" />
 	<zone name="(GMT-09:00) United States: Sitka" zone="America/Sitka" countryCode="US" languageCode="en" localeCode="en_US" />
 	<zone name="(GMT-09:00) United States: Yakutat" zone="America/Yakutat" countryCode="US" languageCode="en" localeCode="en_US" />
-	<zone name="(GMT-08:00) Canada: Vancouver" zone="America/Vancouver" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-08:00) Mexico: Tijuana" zone="America/Tijuana" countryCode="MX" languageCode="es" localeCode="es_MX" />
 	<zone name="(GMT-08:00) Pitcairn Islands" zone="Pacific/Pitcairn" countryCode="PN" languageCode="en" localeCode="en_PN" />
 	<zone name="(GMT-08:00) United States: Los Angeles" zone="America/Los_Angeles" countryCode="US" languageCode="en" localeCode="en_US" />
@@ -36,9 +35,8 @@
 	<zone name="(GMT-07:00) Canada: Creston" zone="America/Creston" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-07:00) Canada: Dawson" zone="America/Dawson" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-07:00) Canada: Dawson Creek" zone="America/Dawson_Creek" countryCode="CA" languageCode="en" localeCode="en_CA" />
-	<zone name="(GMT-07:00) Canada: Edmonton" zone="America/Edmonton" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-07:00) Canada: Fort Nelson" zone="America/Fort_Nelson" countryCode="CA" languageCode="en" localeCode="en_CA" />
-	<zone name="(GMT-07:00) Canada: Inuvik" zone="America/Inuvik" countryCode="CA" languageCode="en" localeCode="en_CA" />
+	<zone name="(GMT-07:00) Canada: Vancouver" zone="America/Vancouver" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-07:00) Canada: Whitehorse" zone="America/Whitehorse" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-07:00) Mexico: Ciudad Juarez" zone="America/Ciudad_Juarez" countryCode="MX" languageCode="es" localeCode="es_MX" />
 	<zone name="(GMT-07:00) Mexico: Hermosillo" zone="America/Hermosillo" countryCode="MX" languageCode="es" localeCode="es_MX" />
@@ -47,11 +45,12 @@
 	<zone name="(GMT-07:00) United States: Denver" zone="America/Denver" countryCode="US" languageCode="en" localeCode="en_US" />
 	<zone name="(GMT-07:00) United States: Phoenix" zone="America/Phoenix" countryCode="US" languageCode="en" localeCode="en_US" />
 	<zone name="(GMT-06:00) Belize" zone="America/Belize" countryCode="BZ" languageCode="en" localeCode="en_BZ" />
+	<zone name="(GMT-06:00) Canada: Edmonton" zone="America/Edmonton" countryCode="CA" languageCode="en" localeCode="en_CA" />
+	<zone name="(GMT-06:00) Canada: Inuvik" zone="America/Inuvik" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-06:00) Canada: Rankin Inlet" zone="America/Rankin_Inlet" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-06:00) Canada: Regina" zone="America/Regina" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-06:00) Canada: Resolute" zone="America/Resolute" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-06:00) Canada: Swift Current" zone="America/Swift_Current" countryCode="CA" languageCode="en" localeCode="en_CA" />
-	<zone name="(GMT-06:00) Canada: Winnipeg" zone="America/Winnipeg" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-06:00) Chile: Easter" zone="Pacific/Easter" countryCode="CL" languageCode="es" localeCode="es_CL" />
 	<zone name="(GMT-06:00) Costa Rica" zone="America/Costa_Rica" countryCode="CR" languageCode="es" localeCode="es_CR" />
 	<zone name="(GMT-06:00) Ecuador: Galapagos Islands" zone="Pacific/Galapagos" countryCode="EC" languageCode="es" localeCode="es_EC" />
@@ -79,6 +78,7 @@
 	<zone name="(GMT-05:00) Canada: Atikokan" zone="America/Atikokan" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-05:00) Canada: Iqaluit" zone="America/Iqaluit" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-05:00) Canada: Toronto" zone="America/Toronto" countryCode="CA" languageCode="en" localeCode="en_CA" />
+	<zone name="(GMT-05:00) Canada: Winnipeg" zone="America/Winnipeg" countryCode="CA" languageCode="en" localeCode="en_CA" />
 	<zone name="(GMT-05:00) Cayman Islands" zone="America/Cayman" countryCode="KY" languageCode="en" localeCode="en_KY" />
 	<zone name="(GMT-05:00) Colombia" zone="America/Bogota" countryCode="CO" languageCode="es" localeCode="es_CO" />
 	<zone name="(GMT-05:00) Cuba" zone="America/Havana" countryCode="CU" languageCode="es" localeCode="es_CU" />
@@ -174,6 +174,7 @@
 	<zone name="(GMT-02:00) South Georgia and the South Sandwich Islands" zone="Atlantic/South_Georgia" countryCode="GS" languageCode="en" localeCode="en_GS" />
 	<zone name="(GMT-01:00) Cabo Verde" zone="Atlantic/Cape_Verde" countryCode="CV" languageCode="pt" localeCode="pt_CV" />
 	<zone name="(GMT-01:00) Portugal: Azores" zone="Atlantic/Azores" countryCode="PT" languageCode="pt" localeCode="pt_PT" />
+	<zone name="(GMT) Antarctica: Troll" zone="Antarctica/Troll" countryCode="AQ" languageCode="en" localeCode="en_AQ" />
 	<zone name="(GMT) Burkina Faso" zone="Africa/Ouagadougou" countryCode="BF" languageCode="fr" localeCode="fr_BF" />
 	<zone name="(GMT) Faroe Islands" zone="Atlantic/Faroe" countryCode="FO" languageCode="fo" localeCode="fo_FO" />
 	<zone name="(GMT) Gambia" zone="Africa/Banjul" countryCode="GM" languageCode="en" localeCode="en_GM" />
@@ -190,6 +191,7 @@
 	<zone name="(GMT) Liberia" zone="Africa/Monrovia" countryCode="LR" languageCode="en" localeCode="en_LR" />
 	<zone name="(GMT) Mali" zone="Africa/Bamako" countryCode="ML" languageCode="fr" localeCode="fr_ML" />
 	<zone name="(GMT) Mauritania" zone="Africa/Nouakchott" countryCode="MR" languageCode="ar" localeCode="ar_MR" />
+	<zone name="(GMT) Morocco" zone="Africa/El_Aaiun" countryCode="MA" languageCode="ar" localeCode="ar_MA" />
 	<zone name="(GMT) Portugal: Lisbon" zone="Europe/Lisbon" countryCode="PT" languageCode="pt" localeCode="pt_PT" />
 	<zone name="(GMT) Portugal: Madeira" zone="Atlantic/Madeira" countryCode="PT" languageCode="pt" localeCode="pt_PT" />
 	<zone name="(GMT) Saint Helena" zone="Atlantic/St_Helena" countryCode="SH" languageCode="en" localeCode="en_SH" />
@@ -203,7 +205,6 @@
 	<zone name="(GMT+01:00) Algeria" zone="Africa/Algiers" countryCode="DZ" languageCode="ar" localeCode="ar_DZ" />
 	<zone name="(GMT+01:00) Andorra" zone="Europe/Andorra" countryCode="AD" languageCode="ca" localeCode="ca_AD" />
 	<zone name="(GMT+01:00) Angola" zone="Africa/Luanda" countryCode="AO" languageCode="pt" localeCode="pt_AO" />
-	<zone name="(GMT+01:00) Antarctica: Troll" zone="Antarctica/Troll" countryCode="AQ" languageCode="en" localeCode="en_AQ" />
 	<zone name="(GMT+01:00) Austria" zone="Europe/Vienna" countryCode="AT" languageCode="de" localeCode="de_AT" />
 	<zone name="(GMT+01:00) Belgium" zone="Europe/Brussels" countryCode="BE" languageCode="nl" localeCode="nl_BE" />
 	<zone name="(GMT+01:00) Benin" zone="Africa/Porto-Novo" countryCode="BJ" languageCode="fr" localeCode="fr_BJ" />
@@ -228,7 +229,6 @@
 	<zone name="(GMT+01:00) Malta" zone="Europe/Malta" countryCode="MT" languageCode="mt" localeCode="mt_MT" />
 	<zone name="(GMT+01:00) Monaco" zone="Europe/Monaco" countryCode="MC" languageCode="fr" localeCode="fr_MC" />
 	<zone name="(GMT+01:00) Montenegro" zone="Europe/Podgorica" countryCode="ME" languageCode="sr_Latn" localeCode="sr_Latn_ME" />
-	<zone name="(GMT+01:00) Morocco" zone="Africa/El_Aaiun" countryCode="MA" languageCode="ar" localeCode="ar_MA" />
 	<zone name="(GMT+01:00) Netherlands" zone="Europe/Amsterdam" countryCode="NL" languageCode="nl" localeCode="nl_NL" />
 	<zone name="(GMT+01:00) Niger" zone="Africa/Niamey" countryCode="NE" languageCode="fr" localeCode="fr_NE" />
 	<zone name="(GMT+01:00) Nigeria" zone="Africa/Lagos" countryCode="NG" languageCode="en" localeCode="en_NG" />
@@ -392,6 +392,7 @@
 	<zone name="(GMT+10:00) Australia: Brisbane" zone="Australia/Brisbane" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+10:00) Australia: Hobart" zone="Australia/Hobart" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+10:00) Australia: Lindeman Island" zone="Australia/Lindeman" countryCode="AU" languageCode="en" localeCode="en_AU" />
+	<zone name="(GMT+10:00) Australia: Lord Howe Island" zone="Australia/Lord_Howe" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+10:00) Australia: Macquarie Island" zone="Antarctica/Macquarie" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+10:00) Australia: Melbourne" zone="Australia/Melbourne" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+10:00) Australia: Sydney" zone="Australia/Sydney" countryCode="AU" languageCode="en" localeCode="en_AU" />
@@ -401,7 +402,6 @@
 	<zone name="(GMT+10:00) Papua New Guinea: Port Moresby" zone="Pacific/Port_Moresby" countryCode="PG" languageCode="tpi" localeCode="tpi_PG" />
 	<zone name="(GMT+10:00) Russia: Ust-Nera" zone="Asia/Ust-Nera" countryCode="RU" languageCode="ru" localeCode="ru_RU" />
 	<zone name="(GMT+10:00) Russia: Vladivostok" zone="Asia/Vladivostok" countryCode="RU" languageCode="ru" localeCode="ru_RU" />
-	<zone name="(GMT+10:30) Australia: Lord Howe Island" zone="Australia/Lord_Howe" countryCode="AU" languageCode="en" localeCode="en_AU" />
 	<zone name="(GMT+11:00) Micronesia: Kosrae" zone="Pacific/Kosrae" countryCode="FM" languageCode="en" localeCode="en_FM" />
 	<zone name="(GMT+11:00) Micronesia: Pohnpei" zone="Pacific/Pohnpei" countryCode="FM" languageCode="en" localeCode="en_FM" />
 	<zone name="(GMT+11:00) New Caledonia" zone="Pacific/Noumea" countryCode="NC" languageCode="fr" localeCode="fr_NC" />
